@@ -1,0 +1,7 @@
+streamlit
+pypdf
+python-dotenv
+requests
+numpy
+duckduckgo-search
+beautifulsoup4
